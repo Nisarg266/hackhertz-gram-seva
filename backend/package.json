@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start:sqlite": "node server-sqlite.js",
-    "start:mysql": "node server-sql.js",
+    "start:sqlite": "node init && node server-sqlite.js",
+    "start:mysql": "node init && node server-sql.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon backend/server-sqlite.js"
+    "dev": "node init && nodemon backend/server-sqlite.js"
   },
   "author": "",
   "license": "ISC",
@@ -17,7 +17,7 @@
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
     "mysql2": "^3.14.5",
-    "nodemailer": "^7.0.6",
+    "nodemailer": "^8.0.4",
     "sqlite3": "^5.1.7"
   },
   "devDependencies": {
